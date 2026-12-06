@@ -3,7 +3,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def home():
-    return render_template('index.html')
+    return render_template('index.html', posts = "posts", param = "param", prev = "prev", next = "next")
 
 @app.route('/post')
 def post():
